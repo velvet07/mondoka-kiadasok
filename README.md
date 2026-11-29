@@ -65,6 +65,10 @@ Maga az alkalmazás nem kér előfizetést. A felismerést a saját ElevenLabs-f
 
 ## Változásnapló
 
+### 0.1.18 (2026. november 29.)
+
+- Az automatikus frissítés első éles próbája: a 0.1.17-ről erre a verzióra a Mondóka magától frissül. Az alkalmazásban nincs más változás.
+
 ### 0.1.17 (2026. november 28.)
 
 Az első nyilvános kiadás.
