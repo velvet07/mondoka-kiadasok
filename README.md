@@ -39,10 +39,21 @@ A gombok a beállításokban átállíthatók. A képernyő alján egy kis jelz�
 
 1. Töltsd le a `Mondoka-Setup-<verzió>.exe` fájlt a [legújabb kiadásból](https://github.com/velvet07/mondoka-kiadasok/releases/latest), és futtasd. Rendszergazdai jog nem kell.
 2. A telepítő nincs digitálisan aláírva, ezért a Windows SmartScreen figyelmeztethet: **További információ** → **Futtatás mindenképp**.
-3. Első indításkor megnyílik a beállítás: add meg a saját **ElevenLabs API-kulcsodat**. Mondóka egy próbakapcsolattal ellenőrzi (hangot nem küld).
+3. Első indításkor megnyílik a beállítás: add meg a saját **ElevenLabs API-kulcsodat** (hogyan kapsz ilyet: [lent](#elevenlabs-api-kulcs)). Mondóka egy próbakapcsolattal ellenőrzi (hangot nem küld).
 4. Kész. A tálcán megjelenik a Mondóka ikonja.
 
 Ha más diktálóprogram is fut, és ugyanazt a gombot használja, az egyiknél állítsd át a gombot, különben mindkettő elkapja.
+
+## ElevenLabs API-kulcs
+
+A felismeréshez egy saját ElevenLabs-fiók és abban egy API-kulcs kell. Ugyanaz a kulcs mehet a Windows- és az Android-változatba is.
+
+1. Regisztrálj vagy lépj be: [elevenlabs.io/app/sign-up](https://elevenlabs.io/app/sign-up).
+2. Nyisd meg az API-kulcsok oldalát: [elevenlabs.io/app/developers/api-keys](https://elevenlabs.io/app/developers/api-keys) (a menüben: **Developers** → **API Keys**).
+3. Hozz létre egy új kulcsot. A jogosultságoknál a **Speech to Text** legyen engedélyezve; Mondókának más nem kell, a többit nyugodtan kikapcsolhatod.
+4. A kulcsot az ElevenLabs csak egyszer mutatja meg: másold ki rögtön, és illeszd be a Mondóka beállításaiba (**Ellenőrzés és mentés**).
+
+A kulcs olyan, mint egy jelszó: ne küldd el senkinek. Ha kiszivárgott, ugyanezen az oldalon törölheted, és csinálhatsz újat.
 
 ## Mibe kerül?
 
@@ -59,10 +70,35 @@ Maga az alkalmazás nem kér előfizetést. A felismerést a saját ElevenLabs-f
 
 Az Android-változat egy lebegő mikrofongombot mutat, amikor egy szövegmezőbe koppintasz: koppintás indít és leállít, nyomva tartva addig vesz, amíg nyomod. A szöveg a kurzor helyére kerül.
 
-1. A [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) közül a legfrissebb `android-v…` kiadásnál töltsd le a `Mondoka-android-<verzió>.apk` fájlt, és nyisd meg a telefonon. (Az „Assets” alatti „latest” jelölés a Windows-telepítőé.)
-2. Ha a telepítés „Az alkalmazás nincs telepítve” hibával megáll, a Play Áruházban a Play Protect ellenőrzését kell egy időre kikapcsolni.
-3. Az alkalmazásban a Kezdőlap mutatja, mi hiányzik még: API-kulcs, akadálymentesítési szolgáltatás, mikrofon, akkumulátor-kivétel.
-4. Új verziónál a Mondóka értesítést küld, és a Kezdőlapon egy gombbal frissít. Az első frissítéskor a telefon egyszer engedélyt kér, hogy a Mondóka telepíthessen.
+### Telepítés
+
+1. A telefon böngészőjében nyisd meg a [kiadásokat](https://github.com/velvet07/mondoka-kiadasok/releases), és a legfrissebb `android-v…` kiadásnál az **Assets** alatt töltsd le a `Mondoka-android-<verzió>.apk` fájlt. (A „Latest” jelölésű kiadás a Windows-telepítőé.)
+2. Nyisd meg a letöltött fájlt. Ha a telefon rákérdez, engedélyezd a böngészőnek, hogy alkalmazást telepítsen („Engedélyezés ebből a forrásból”), majd lépj vissza, és nyomd meg a **Telepítés** gombot.
+3. Ha a telepítés „Az alkalmazás nincs telepítve” hibával megáll: a Play Áruházban a profilképed → **Play Protect** → fogaskerék, és kapcsold ki egy időre az alkalmazások ellenőrzését. Telepítés után visszakapcsolhatod.
+
+### Beállítás (egyszer kell)
+
+Nyisd meg a Mondókát. A **Kezdőlapon** a „Beállításra vár” kártya sorolja fel, mi hiányzik még; ugyanez a lista a **Beállítások → Engedélyek** alatt is megvan, minden sor mellett „rendben” vagy „hiányzik” jelzéssel. Egy sorra koppintva a Mondóka a megfelelő rendszerképernyőre visz.
+
+1. **ElevenLabs API-kulcs.** Beállítások → ElevenLabs API-kulcs: illeszd be a kulcsot (hogyan kapsz ilyet: [fent](#elevenlabs-api-kulcs)), majd **Ellenőrzés és mentés**. A kulcs titkosítva marad a telefonon.
+2. **Akadálymentesítési szolgáltatás.** Ez mutatja a lebegő mikrofongombot, és ez írja be a szöveget a kurzor helyére. A megnyíló listában keresd meg a **Mondóka** sort (néha a „Letöltött alkalmazások” vagy „Telepített szolgáltatások” alatt), kapcsold be, és fogadd el a figyelmeztetést. A Mondóka a képernyő tartalmát csak a szövegmező megtalálásához használja, nem menti és nem küldi el.
+   - Ha a kapcsoló szürke, vagy „Korlátozott beállítás” üzenetet kapsz (az Áruházon kívülről telepített alkalmazásoknál az Android 13-tól ez a szokásos): nyisd meg a Mondóka alkalmazásinfóját (Beállítások → Engedélyek → **Alkalmazásinfó**), a jobb felső **⋮** menüben válaszd a **Korlátozott beállítások engedélyezése** pontot, majd próbáld újra. A pontos menünév telefononként kicsit eltérhet.
+3. **Mikrofon és értesítések.** Koppints a sorra, és engedélyezd mindkettőt. A mikrofon a felvételhez kell, az értesítés a hibajelzésekhez és a frissítésekhez.
+4. **Akkumulátor: nincs korlátozás.** Koppints a sorra, és engedélyezd, hogy a Mondóka a háttérben is fusson. Enélkül a rendszer egy idő után leállíthatja, és eltűnik a gomb.
+5. **Xiaomi, Redmi, POCO (és néhány más gyártó) telefonon** ezen felül: Alkalmazásinfó → **Automatikus indítás** bekapcsolva, és az akkumulátor-beállításnál **Nincs korlátozás**.
+
+Ha minden sor „rendben”, koppints bármelyik alkalmazás szövegmezőjébe: megjelenik a mikrofongomb.
+
+### Használat és beállítások
+
+- **Koppintás** a gombra: indítja a felvételt, újabb koppintás leállítja. **Nyomva tartva** addig vesz, amíg nyomod.
+- A gomb **mérete** és azok az alkalmazások, ahol **ne jelenjen meg**, a Beállítások → Buborék alatt állíthatók.
+- Ugyanitt: nyelv, töltelékszavak szűrése, pont nélkül ha egy mondat, szóköz a szöveg végére, rezgés, téma.
+- A **Szótár** fülön nevek, szakszavak és cserék adhatók meg, és importálhatók vagy exportálhatók.
+
+### Frissítés
+
+Új verziónál a Mondóka értesítést küld, és a Kezdőlapon megjelenik egy **Telepítés** gomb (kézzel is rákereshetsz: Beállítások → Névjegy, koppints a verziószámra). Az első frissítéskor a telefon egyszer engedélyt kér, hogy a Mondóka alkalmazást telepíthessen: kapcsold be az „Engedélyezés ebből a forrásból” kapcsolót, lépj vissza, és nyomd meg újra a telepítést.
 
 ## Rendszerigény
 
