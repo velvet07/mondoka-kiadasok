@@ -1,6 +1,6 @@
 # Mondóka
 
-**Mondd ki, és már ott is van.** Mondóka egy magyar diktálóalkalmazás Windowsra (és Androidra): nyomva tartod a gombot, beszélsz, elengeded, és a szöveg bekerül oda, ahol a kurzor áll. Levélbe, chatbe, dokumentumba, böngészőbe, bármilyen programba.
+**Mondd ki, és már ott is van.** Mondóka egy magyar diktálóalkalmazás Windowsra, Androidra és Macre (béta): nyomva tartod a gombot, beszélsz, elengeded, és a szöveg bekerül oda, ahol a kurzor áll. Levélbe, chatbe, dokumentumba, böngészőbe, bármilyen programba.
 
 ### [⬇ A legújabb verzió letöltése](https://github.com/velvet07/mondoka-kiadasok/releases/latest)
 
@@ -100,15 +100,46 @@ Ha minden sor „rendben”, koppints bármelyik alkalmazás szövegmezőjébe: 
 
 Új verziónál a Mondóka értesítést küld, és a Kezdőlapon megjelenik egy **Telepítés** gomb (kézzel is rákereshetsz: Beállítások → Névjegy, koppints a verziószámra). Az első frissítéskor a telefon egyszer engedélyt kér, hogy a Mondóka alkalmazást telepíthessen: kapcsold be az „Engedélyezés ebből a forrásból” kapcsolót, lépj vissza, és nyomd meg újra a telepítést.
 
+## Mac (béta)
+
+Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy újabb rendszerre. Ugyanúgy működik, mint a Windows-változat: nyomva tartod a gombot, beszélsz, elengeded, és a szöveg bekerül oda, ahol a kurzor áll.
+
+### Telepítés
+
+1. A [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) között a legfrissebb `macos-v…` kiadásnál az **Assets** alatt töltsd le a `Mondoka-macOS-<verzió>.zip` fájlt.
+2. Csomagold ki (dupla kattintás), és húzd a `Mondoka.app`-ot az **Alkalmazások** mappába.
+3. Első megnyitás: Finderben **jobb klikk** a Mondoka.app-on → **Megnyitás**, majd a felugró ablakban újra **Megnyitás**. Ha ezt nem kínálja fel: **Rendszerbeállítások → Adatvédelem és biztonság**, lent **Megnyitás mindenképp**.
+4. A Mondóka a menüsorban jelenik meg (mikrofon ikon), a Dockban nem.
+
+### Beállítás (egyszer kell)
+
+1. **Engedélyek** (Rendszerbeállítások → Adatvédelem és biztonság): **Mikrofon**, **Kisegítő hozzáférés** (a gyorsbillentyűhöz és a beillesztéshez) és **Bemenetfigyelés**. A Mondóka Beállítások → Engedélyek lapja mutatja, mi hiányzik, és a megfelelő oldalra visz. Ha megadás után sem működik a gyorsbillentyű, lépj ki a Mondókából, és indítsd újra.
+2. **ElevenLabs API-kulcs:** menüsor ikon → Beállítások → Általános, majd **Ellenőrzés és mentés**. A kulcs a macOS Kulcskarikájába kerül.
+
+### Használat
+
+- **Jobb Command (⌘)** nyomva tartva: felvétel, elengedésre beilleszt.
+- **Jobb Command + Szóköz:** kéz nélküli mód, újra lenyomva leáll és beilleszt. Felvétel közben az **Esc** elveti.
+- A felvétel gombja a Beállításokban átállítható (jobb Option, Fn, Control+Option).
+- Új verziónál a Mondóka szól, és letölti; csak ellenőrzött aláírású frissítést nyit meg.
+
 ## Rendszerigény
 
-- Windows 10 vagy 11, 64 bites, vagy Android 10 vagy újabb
+- Windows 10 vagy 11, 64 bites, Android 10 vagy újabb, vagy Apple processzoros Mac macOS 13-tól
 - Mikrofon és internetkapcsolat
 - ElevenLabs-fiók API-kulccsal
 
 ---
 
 ## Változásnapló
+
+### 0.1.22, Android 0.1.8, Mac 0.1.8 béta (2026. december 1.)
+
+- Új: Mac-változat (béta), Apple processzoros gépekre.
+- Biztonságosabb frissítés: a Windows és a Mac csak a Mondóka saját aláírásával ellátott frissítést telepíti.
+- Windows: ha a szöveg későn érkezik, és közben másik ablakra váltottál, nem oda illeszti be, hanem a vágólapra teszi; beragadt módosítóbillentyű (pl. Win+L után) nem indít felvételt; a gyorsbillentyű magától újraéled, ha a Windows lekapcsolta.
+- Android: kijavítva egy hiba, ami miatt a rendszer leállíthatta az alkalmazást (pl. ha hívás közben nem indult a mikrofon); ha a szolgáltatás leállt, a Beállítások jelzi, mit kell tenni; a napló rögzíti, miért állt le legutóbb.
+- Mindenhol: ha nem ismer fel szöveget, szól; a felvétel 10 perc után magától leáll; lemezhiba nem viheti el a szöveget.
 
 ### Android 0.1.6 (2026. november 29.)
 
