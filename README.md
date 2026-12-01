@@ -2,9 +2,15 @@
 
 **Mondd ki, és már ott is van.** Mondóka egy magyar diktálóalkalmazás Windowsra, Androidra és Macre (béta): nyomva tartod a gombot, beszélsz, elengeded, és a szöveg bekerül oda, ahol a kurzor áll. Levélbe, chatbe, dokumentumba, böngészőbe, bármilyen programba.
 
-### [⬇ A legújabb verzió letöltése](https://github.com/velvet07/mondoka-kiadasok/releases/latest)
+## ⬇ Letöltés
 
-A kiadás oldalán az **Assets** alatt a `Mondoka-Setup-<verzió>.exe` fájl kell. (A mellette álló „Source code” linkeket a GitHub minden kiadáshoz automatikusan hozzáadja; ebben a repóban csak ez a leírás van, az alkalmazás forráskódja nem.)
+| Rendszer | Fájl |
+|---|---|
+| **Windows** | [Mondoka-Setup-0.1.22.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.22/Mondoka-Setup-0.1.22.exe) |
+| **Android** | [Mondoka-android-0.1.8.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.8/Mondoka-android-0.1.8.apk) |
+| **Mac (béta)** | [Mondoka-macOS-0.1.8.zip](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.8/Mondoka-macOS-0.1.8.zip) |
+
+A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, rendszerenként. Az összes kiadás a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) oldalon van; ott a `.sig` fájlok a frissítő aláírás-ellenőrzéséhez kellenek, a „Source code” linkeket pedig a GitHub magától teszi minden kiadáshoz (ebben a repóban csak ez a leírás van, a forráskód nem).
 
 ---
 
