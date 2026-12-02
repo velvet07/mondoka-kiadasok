@@ -6,9 +6,9 @@
 
 | Rendszer | Fájl |
 |---|---|
-| **Windows** | [Mondoka-Setup-0.1.22.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.22/Mondoka-Setup-0.1.22.exe) |
-| **Android** | [Mondoka-android-0.1.8.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.8/Mondoka-android-0.1.8.apk) |
-| **Mac (béta)** | [Mondoka-macOS-0.1.8.zip](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.8/Mondoka-macOS-0.1.8.zip) |
+| **Windows** | [Mondoka-Setup-0.1.25.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.25/Mondoka-Setup-0.1.25.exe) |
+| **Android** | [Mondoka-android-0.1.10.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.10/Mondoka-android-0.1.10.apk) |
+| **Mac (béta)** | [Mondoka-macOS-0.1.10.zip](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.10/Mondoka-macOS-0.1.10.zip) |
 
 A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, rendszerenként. Az összes kiadás a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) oldalon van; ott a `.sig` fájlok a frissítő aláírás-ellenőrzéséhez kellenek, a „Source code” linkeket pedig a GitHub magától teszi minden kiadáshoz (ebben a repóban csak ez a leírás van, a forráskód nem).
 
@@ -22,7 +22,7 @@ A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, ren
 - **Saját szótár.** Nevek, cégnevek, szakszavak, amiket mindig jól akarsz látni. Cserék is megadhatók (pl. egy rövidítésből a teljes forma).
 - **Tanul a javításaidból.** Ha egy diktált szót utólag kijavítasz, Mondóka csendben felveszi a szótárba, és legközelebb már ezt a formát várja.
 - **Kéz nélküli mód.** Hosszabb szöveghez nem kell nyomva tartani a gombot: egy gomb indít, egy újabb leállít.
-- **Előzmények.** Az utolsó 7 nap diktálásai egy listában, dupla kattintással vágólapra másolhatók.
+- **Előzmények.** Az utolsó 7 nap diktálásai egy listában, a sor végi ikonnal egy kattintással vágólapra másolhatók.
 - **Semmi nem vész el.** Ha a felismerés nem sikerül (pl. megszakad a net), a hang megmarad, és egy kattintással újrapróbálható.
 - **Összesítő.** Hány szót diktáltál a hónapban, milyen tempóban, és mennyibe került.
 - **Világos és sötét téma**, éles megjelenés full HD-n és 4K-n is.
@@ -138,6 +138,11 @@ Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy 
 ---
 
 ## Változásnapló
+
+### 0.1.25, Android 0.1.10, Mac 0.1.10 béta (2026. december 2.)
+
+- Szótár: a legutóbb felvett szó áll a lista tetején.
+- Előzmények: minden sor végén másolás-ikon, egy kattintással vágólapra teszi a szöveget; a sikertelen diktálásoknál ugyanott az újrapróbálás ikon.
 
 ### 0.1.22, Android 0.1.8, Mac 0.1.8 béta (2026. december 1.)
 
