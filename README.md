@@ -6,9 +6,9 @@
 
 | Rendszer | Fájl |
 |---|---|
-| **Windows** | [Mondoka-Setup-0.1.32.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.32/Mondoka-Setup-0.1.32.exe) |
-| **Android** | [Mondoka-android-0.1.15.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.15/Mondoka-android-0.1.15.apk) |
-| **Mac (béta)** | [Mondoka-macOS-0.1.21.dmg](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.21/Mondoka-macOS-0.1.21.dmg) |
+| **Windows** | [Mondoka-Setup-0.1.37.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.37/Mondoka-Setup-0.1.37.exe) |
+| **Android** | [Mondoka-android-0.1.25.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.25/Mondoka-android-0.1.25.apk) |
+| **Mac (béta)** | [Mondoka-macOS-0.1.25.dmg](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.25/Mondoka-macOS-0.1.25.dmg) |
 
 A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, rendszerenként. Az összes kiadás a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) oldalon van; ott a `.sig` fájlok a frissítő aláírás-ellenőrzéséhez kellenek, a „Source code” linkeket pedig a GitHub magától teszi minden kiadáshoz (ebben a repóban csak ez a leírás van, a forráskód nem).
 
@@ -138,6 +138,13 @@ Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy 
 ---
 
 ## Változásnapló
+
+### 0.1.37, Android 0.1.25, Mac 0.1.25 béta (2026. december 3.)
+
+- Mindenhol: az Előzményekből újrapróbált diktálás is beleszámít a szótár használatába, ugyanúgy, mint az élő diktálás.
+- Windows: a szótár mentése nem írja felül a közben számolt használatokat; hosszú felvételnél a tartalék feltöltés több időt kap; indításkor törli a korábbi verziók ideiglenes fájljait és a régi telepítőket; első indításkor a zárolt beállításfájl nem okoz összeomlást; a már nem használt erőforrásokat felszabadítja.
+- Android: a mikrofongomb ismét ráhúzható a navigációs sávra; Chrome-ban és más böngészős mezőkben rövid ideig vár a mező frissülésére, hogy a szöveg ne kerüljön be kétszer; ha az értesítéseket nem engedélyezted, már nem írja, hogy nem lehet diktálni; ha a rendszer egyszer nem engedte elindítani a mikrofont, a következő diktálás nem áll le azonnal; a szótár mentése nem írja felül a közben számolt használatokat.
+- Mac: ha felvétel közben megváltozik a hangeszköz (pl. csatlakozik az AirPods), a Mondóka leállítja a felvételt, leírja a már felvett részt, és szól.
 
 ### 0.1.32, Android 0.1.15, Mac 0.1.21 béta (2026. december 3.)
 
