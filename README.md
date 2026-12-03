@@ -8,7 +8,7 @@
 |---|---|
 | **Windows** | [Mondoka-Setup-0.1.25.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.25/Mondoka-Setup-0.1.25.exe) |
 | **Android** | [Mondoka-android-0.1.10.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.10/Mondoka-android-0.1.10.apk) |
-| **Mac (béta)** | [Mondoka-macOS-0.1.10.zip](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.10/Mondoka-macOS-0.1.10.zip) |
+| **Mac (béta)** | [Mondoka-macOS-0.1.16.dmg](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.16/Mondoka-macOS-0.1.16.dmg) |
 
 A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, rendszerenként. Az összes kiadás a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) oldalon van; ott a `.sig` fájlok a frissítő aláírás-ellenőrzéséhez kellenek, a „Source code” linkeket pedig a GitHub magától teszi minden kiadáshoz (ebben a repóban csak ez a leírás van, a forráskód nem).
 
@@ -112,9 +112,9 @@ Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy 
 
 ### Telepítés
 
-1. A [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) között a legfrissebb `macos-v…` kiadásnál az **Assets** alatt töltsd le a `Mondoka-macOS-<verzió>.zip` fájlt.
-2. Csomagold ki (dupla kattintás), és húzd a `Mondoka.app`-ot az **Alkalmazások** mappába.
-3. Első megnyitás: Finderben **jobb klikk** a Mondoka.app-on → **Megnyitás**, majd a felugró ablakban újra **Megnyitás**. Ha ezt nem kínálja fel: **Rendszerbeállítások → Adatvédelem és biztonság**, lent **Megnyitás mindenképp**.
+1. Töltsd le a `Mondoka-macOS-<verzió>.dmg` fájlt (link fent, a Letöltésnél). A korábbi verziók a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) között vannak, a `macos-v…` kiadásoknál.
+2. Nyisd meg a dmg-t (dupla kattintás), és a megnyíló ablakban húzd a `Mondoka.app`-ot az **Alkalmazások** mappa ikonjára (felirata: Applications). Utána a lemezt kiadhatod.
+3. Első megnyitás: a macOS jelzi, hogy nem tudja ellenőrizni az alkalmazást. macOS 15-től ilyenkor nyisd meg a **Rendszerbeállítások → Adatvédelem és biztonság** oldalt, és lent kattints a **Megnyitás mindenképp** gombra. (macOS 14-en és korábbi rendszeren a Finderben **jobb klikk → Megnyitás** is elég.)
 4. A Mondóka a menüsorban jelenik meg (mikrofon ikon), a Dockban nem.
 
 ### Beállítás (egyszer kell)
@@ -138,6 +138,11 @@ Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy 
 ---
 
 ## Változásnapló
+
+### Mac 0.1.16 béta (2026. december 3.)
+
+- Javítva: a Mac-változat indításkor összeomlott.
+- A Mac-változat .dmg fájlként tölthető le: megnyitás után a Mondoka.app az Alkalmazások mappára húzható.
 
 ### 0.1.25, Android 0.1.10, Mac 0.1.10 béta (2026. december 2.)
 
