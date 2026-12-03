@@ -6,9 +6,9 @@
 
 | Rendszer | Fájl |
 |---|---|
-| **Windows** | [Mondoka-Setup-0.1.25.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.25/Mondoka-Setup-0.1.25.exe) |
-| **Android** | [Mondoka-android-0.1.10.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.10/Mondoka-android-0.1.10.apk) |
-| **Mac (béta)** | [Mondoka-macOS-0.1.16.dmg](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.16/Mondoka-macOS-0.1.16.dmg) |
+| **Windows** | [Mondoka-Setup-0.1.32.exe](https://github.com/velvet07/mondoka-kiadasok/releases/download/v0.1.32/Mondoka-Setup-0.1.32.exe) |
+| **Android** | [Mondoka-android-0.1.15.apk](https://github.com/velvet07/mondoka-kiadasok/releases/download/android-v0.1.15/Mondoka-android-0.1.15.apk) |
+| **Mac (béta)** | [Mondoka-macOS-0.1.21.dmg](https://github.com/velvet07/mondoka-kiadasok/releases/download/macos-v0.1.21/Mondoka-macOS-0.1.21.dmg) |
 
 A linkre kattintva a letöltés azonnal indul. A telepítés lépései lent, rendszerenként. Az összes kiadás a [kiadások](https://github.com/velvet07/mondoka-kiadasok/releases) oldalon van; ott a `.sig` fájlok a frissítő aláírás-ellenőrzéséhez kellenek, a „Source code” linkeket pedig a GitHub magától teszi minden kiadáshoz (ebben a repóban csak ez a leírás van, a forráskód nem).
 
@@ -138,6 +138,13 @@ Menüsoros alkalmazás Apple processzoros (M1 vagy újabb) Macre, macOS 13 vagy 
 ---
 
 ## Változásnapló
+
+### 0.1.32, Android 0.1.15, Mac 0.1.21 béta (2026. december 3.)
+
+- Mindenhol: egymondatos diktálásnál a mondat végén is megmarad a sorszám és a gyakori rövidítések pontja („december 3.”, „stb.”, „Kft.”); a szótár csak a szó elején álló előfordulást számolja: a „mai” már nem számít az „AI” használatának, a toldalékos „Excelben” viszont az „Excel” használatának számít.
+- Windows: ha beillesztéskor még le van nyomva a Win, az Alt vagy a Shift, a Mondóka nem illeszt be, a szöveg a vágólapon marad, és szól; a főablakban fellépő váratlan hiba nem zárja be a Mondókát; a sérült beállítás-, szótár- vagy előzményfájlt félreteszi, nem írja felül; az API-kulcsba került láthatatlan karakter nem okoz összeomlást.
+- Android: Android 10-en nem omlik össze megnyitáskor; jelszómezőben nem jelenik meg a mikrofongomb; a gomb a telefon elforgatása és a gomb elhúzása után is a képernyőn marad; a nyomva tartott gomb elengedése mindig leállítja a felvételt, akkor is, ha koppintással indult.
+- Mac: a Beállítások szövegmezőiben működik a ⌘C, ⌘V, ⌘X, ⌘A és ⌘Z; szól, ha az API-kulcsot nem sikerül a Kulcskarikába menteni vagy onnan törölni; a Beállítások ablak frissüléskor sem dobja el a még nem mentett módosításokat.
 
 ### Mac 0.1.16 béta (2026. december 3.)
 
