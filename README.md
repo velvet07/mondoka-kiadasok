@@ -193,3 +193,14 @@ Az első nyilvános kiadás.
 - A szótár tanul a javításaidból.
 - Egymondatos diktálásnál elhagyható a záró pont (kapcsoló a beállításokban).
 - A telepítő megkérdezi, induljon-e a Windows-zal, és frissítéskor leállítja a futó példányt.
+
+---
+
+## Felhasználási feltételek
+
+A Mondóka elsősorban a szerző saját használatára készült, de bárki letöltheti. A letöltés és a használat a saját felelősségedre történik, és ezzel elfogadod az alábbi feltételeket.
+
+- Az alkalmazás a jelenlegi állapotában, garancia nélkül érhető el. A szerző nem vállalja, hogy az alkalmazás hibátlanul vagy megszakítás nélkül működik, sem azt, hogy a jövőben is fejleszti vagy támogatja.
+- A jogszabályok által megengedett mértékig a szerző nem felel az alkalmazás használatából eredő kárért (például elveszett vagy rossz helyre került szövegért).
+- Az ElevenLabs-fiókodért, a rajta keletkező díjakért és az ElevenLabs felhasználási feltételeinek betartásáért te felelsz.
+- A Mondóka nem nyílt forráskódú. Minden jog fenntartva.
