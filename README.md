@@ -203,4 +203,4 @@ A Mondóka elsősorban a szerző saját használatára készült, de bárki let�
 - Az alkalmazás a jelenlegi állapotában, garancia nélkül érhető el. A szerző nem vállalja, hogy az alkalmazás hibátlanul vagy megszakítás nélkül működik, sem azt, hogy a jövőben is fejleszti vagy támogatja.
 - A jogszabályok által megengedett mértékig a szerző nem felel az alkalmazás használatából eredő kárért (például elveszett vagy rossz helyre került szövegért).
 - Az ElevenLabs-fiókodért, a rajta keletkező díjakért és az ElevenLabs felhasználási feltételeinek betartásáért te felelsz.
-- A Mondóka nem nyílt forráskódú. Minden jog fenntartva.
+- A Mondóka nem nyílt forráskódú. Minden jog fenntartva. A benne felhasznált nyílt forráskódú összetevőkre a saját licencük vonatkozik: [Nyílt forráskódú összetevők](LICENCEK.md).
