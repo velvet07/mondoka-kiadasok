@@ -54,7 +54,7 @@ Ha más diktálóprogram is fut, és ugyanazt a gombot használja, az egyiknél 
 
 A felismeréshez egy saját ElevenLabs-fiók és abban egy API-kulcs kell. Ugyanaz a kulcs mehet a Windows- és az Android-változatba is.
 
-1. Regisztrálj vagy lépj be: [elevenlabs.io/app/sign-up](https://elevenlabs.io/app/sign-up).
+1. Regisztrálj vagy lépj be: [elevenlabs.io](https://try.elevenlabs.io/iu2dsgwqpwfa).
 2. Nyisd meg az API-kulcsok oldalát: [elevenlabs.io/app/developers/api-keys](https://elevenlabs.io/app/developers/api-keys) (a menüben: **Developers** → **API Keys**).
 3. Hozz létre egy új kulcsot. A jogosultságoknál a **Speech to Text** legyen engedélyezve; Mondókának más nem kell, a többit nyugodtan kikapcsolhatod.
 4. A kulcsot az ElevenLabs csak egyszer mutatja meg: másold ki rögtön, és illeszd be a Mondóka beállításaiba (**Ellenőrzés és mentés**).
